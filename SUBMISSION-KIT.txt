@@ -1,0 +1,61 @@
+BOOKSTORE MANAGEMENT — SUBMISSION FIELDS
+
+Video title
+Task Demo - DAS017663 - Bookstore Management
+
+Video category
+Python Full Stack
+
+YouTube video URL
+Paste the link to the uploaded demo video. A local MP4 file does not have a YouTube URL.
+
+Video description
+Bookstore Management System | Python, Django and MySQL
+This demonstration covers the catalog, inventory, shopping cart, checkout, orders, reviews, wishlist and staff sales reporting.
+Student code: DAS017663
+
+GitHub repository URL
+Paste the URL of your published repository. Use the repository containing this project's source code.
+
+Additional file
+Bookstore-Project-Report.pdf can be attached if the portal accepts it. The full source is in the project ZIP.
+
+Additional notes
+The project uses Python, Django and MySQL. The source package includes migrations, sample catalog data, setup instructions and automated tests. Eight tests passed against MySQL 8.4. Payment selection is recorded for demonstration and does not charge customers.
+
+Task review
+Choose your own rating and describe your actual experience. Example wording, if it matches your experience
+The project helped me understand Django models, forms, templates and how order placement updates inventory in MySQL.
+
+BLOG FIELDS
+
+Blog post title
+Task Submission - DAS017663 - Bookstore Management
+
+Post URL
+Use the portal's auto-generated URL.
+
+Blog category
+Task Submission
+
+Subcategory
+Python Full Stack Internship
+
+Tags
+Python, Django, MySQL, HTML, CSS, Bookstore, Inventory Management, Full Stack
+
+Excerpt
+A Python and Django bookstore application with a searchable catalog, shopping cart, checkout, order tracking, reviews and staff sales reporting.
+
+Technologies used
+Python, Django, MySQL, HTML, CSS
+
+Task duration
+Enter your actual duration. The proposed internship schedule allows 6 days for this project.
+
+Task outcome
+The project provides the requested bookstore workflows. Eight automated tests passed against MySQL 8.4. Payment selection is demonstrative.
+
+BLOG CONTENT
+Copy the text from blog-content.txt into the blog editor.
+

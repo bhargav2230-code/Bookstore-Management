@@ -1,0 +1,39 @@
+Bookstore Management System
+
+Student: Nadila Bhargav Rao
+Student code: DAS017663
+Domain: Python Full Stack
+Internship ID: 8274
+
+Project overview
+The Bookstore Management System is a web application for browsing books, managing stock and placing orders. It uses Django for application logic and MySQL for persistent data.
+
+Objectives
+The project organizes book information, tracks available stock and provides a consistent process for placing and reviewing orders.
+
+Features
+• Book catalog with title and author search, category and genre filters.
+• Inventory quantities and low-stock labels.
+• Shopping cart with quantity updates and calculated totals.
+• Checkout with a shipping address, payment choice and order summary.
+• Registration, login, logout and profile management.
+• Order history, details and status tracking.
+• Customer reviews and ratings.
+• Wishlist for books saved for later.
+• Staff sales report with date filters and top books.
+
+Database design
+Categories group books. Customer accounts connect to profiles, cart items, orders, reviews and wishlist items. Order items retain the title and price used when the order was placed.
+
+Implementation
+Django models define the database structure. Views handle requests and templates display pages. The checkout service checks stock, saves the order and updates inventory in a database transaction. Staff manage books and order statuses through Django admin.
+
+Technologies used
+Python, Django, MySQL, HTML and CSS.
+
+Testing
+Eight automated tests passed against MySQL 8.4. They covered catalog filtering, cart access, order totals, stock checks, registration and checkout, wishlist and reviews, order ownership and the staff sales report.
+
+Outcome
+The application supports the main customer and staff workflows for a local bookstore demonstration. Payment selection is recorded for the demo. Live payment processing and shipping integration are outside the project scope.
+
